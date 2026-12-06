@@ -34412,7 +34412,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "10-22V="
+	(gr_text "12-22V="
 		(at 142 117 270)
 		(layer "B.SilkS")
 		(uuid "3abbd311-5e0e-43ea-8da3-0d8564cf01f3")
