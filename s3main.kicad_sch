@@ -20364,7 +20364,7 @@
 			)
 		)
 	)
-	(global_label "NFAULT"
+	(global_label "~{FAULT}"
 		(shape output)
 		(at 140.97 257.81 180)
 		(fields_autoplaced yes)
@@ -20376,7 +20376,7 @@
 		)
 		(uuid "30475b9e-9faf-4679-ac48-8f6f1f1b74f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.1509 257.81 0)
+			(at 132.4814 257.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21300,7 +21300,7 @@
 			)
 		)
 	)
-	(global_label "NFAULT"
+	(global_label "~{FAULT}"
 		(shape input)
 		(at 177.8 26.67 180)
 		(fields_autoplaced yes)
@@ -21312,7 +21312,7 @@
 		)
 		(uuid "94d8cbb2-7e60-430c-94da-68826d882567")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.9809 26.67 0)
+			(at 169.3114 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21348,7 +21348,7 @@
 			)
 		)
 	)
-	(global_label "NFAULT"
+	(global_label "~{FAULT}"
 		(shape input)
 		(at 133.35 92.71 0)
 		(fields_autoplaced yes)
@@ -21360,7 +21360,7 @@
 		)
 		(uuid "95e83533-a17f-4fe3-abc5-14033eb40eed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 143.1691 92.71 0)
+			(at 141.8386 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21372,7 +21372,7 @@
 			)
 		)
 	)
-	(global_label "TRKEN_NBIDIEN"
+	(global_label "TRKEN_~{BIDIEN}"
 		(shape input)
 		(at 157.48 232.41 180)
 		(fields_autoplaced yes)
@@ -21384,7 +21384,7 @@
 		)
 		(uuid "96f2ec64-28a0-4c8a-ba5c-bf7628048e7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.2139 232.41 0)
+			(at 141.311 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21564,7 +21564,7 @@
 			)
 		)
 	)
-	(global_label "TRKEN_NBIDIEN"
+	(global_label "TRKEN_~{BIDIEN}"
 		(shape input)
 		(at 157.48 240.03 180)
 		(fields_autoplaced yes)
@@ -21576,7 +21576,7 @@
 		)
 		(uuid "a28d2374-8aa3-4815-badd-ded978f15b32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.2139 240.03 0)
+			(at 141.311 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21828,7 +21828,7 @@
 			)
 		)
 	)
-	(global_label "TRKEN_NBIDIEN"
+	(global_label "TRKEN_~{BIDIEN}"
 		(shape output)
 		(at 99.06 215.9 0)
 		(fields_autoplaced yes)
@@ -21840,7 +21840,7 @@
 		)
 		(uuid "b6605fbb-1b6b-439c-ad64-3d4be617ba22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.3261 215.9 0)
+			(at 115.229 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
